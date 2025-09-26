@@ -1,0 +1,108 @@
+	<skill id="47529" toLevel="15" name="冰凍壞滅">
+		<icon>icon.cold_demolition</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectLimit>4-1</affectLimit>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>150</affectRange>
+		<affectScope>RANGE</affectScope>
+		<castRange>70</castRange>
+		<coolTime>2000</coolTime>
+		<effectPoint>
+			<value level="1">-220</value>
+			<value level="2">-270</value>
+			<value level="3">-295</value>
+			<value level="4">-320</value>
+			<value level="5">-345</value>
+			<value level="6">-370</value>
+			<value level="7">-395</value>
+			<value level="8">-420</value>
+			<value level="9">-445</value>
+			<value level="10">-470</value>
+			<value level="11">-495</value>
+			<value level="12">-520</value>
+			<value level="13">-545</value>
+			<value level="14">-570</value>
+			<value level="15">-595</value>
+		</effectPoint>
+		<effectRange>400</effectRange>
+		<hitTime>1500</hitTime>
+		<magicCriticalRate>5</magicCriticalRate>
+		<magicLevel>
+			<value level="1">40</value>
+			<value level="2">50</value>
+			<value level="3">55</value>
+			<value level="4">60</value>
+			<value level="5">65</value>
+			<value level="6">70</value>
+			<value level="7">75</value>
+			<value level="8">80</value>
+			<value level="9">85</value>
+			<value level="10">90</value>
+			<value level="11">91</value>
+			<value level="12">92</value>
+			<value level="13">93</value>
+			<value level="14">94</value>
+			<value level="15">95</value>
+		</magicLevel>
+		<magicLevel>76</magicLevel>
+		<mpConsume>
+			<value level="1">33</value>
+			<value level="2">40</value>
+			<value level="3">44</value>
+			<value level="4">48</value>
+			<value level="5">51</value>
+			<value level="6">55</value>
+			<value level="7">59</value>
+			<value level="8">63</value>
+			<value level="9">66</value>
+			<value level="10">70</value>
+			<value level="11">72</value>
+			<value level="12">73</value>
+			<value level="13">74</value>
+			<value level="14">75</value>
+			<value level="15">76</value>
+		</mpConsume>
+		<nextAction>ATTACK</nextAction>
+		<reuseDelay>4000</reuseDelay>
+		<conditions>
+			<condition name="EquipWeapon">
+				<weaponType>
+					<item>SWORD</item>
+				</weaponType>
+			</condition>
+		</conditions>
+		<effects>
+			<effect name="PhysicalDamage" fromLevel="1" toLevel="5">
+				<power>
+					<value level="1">1569</value>
+					<value level="2">2752</value>
+					<value level="3">3358</value>
+					<value level="4">3974</value>
+					<value level="5">4600</value>
+				</power>
+				<criticalChance>15</criticalChance>
+				<ignoreShieldDefence>true</ignoreShieldDefence>
+				<pDefMod>0.8</pDefMod>
+				<repeatCount>2</repeatCount>
+			</effect>
+			<effect name="PhysicalDamage" fromLevel="6" toLevel="15">
+				<power>
+					<value level="6">5233</value>
+					<value level="7">5873</value>
+					<value level="8">7544</value>
+					<value level="9">8056</value>
+					<value level="10">8569</value>
+					<value level="11">8826</value>
+					<value level="12">9090</value>
+					<value level="13">9362</value>
+					<value level="14">9642</value>
+					<value level="15">9931</value>
+				</power>
+				<criticalChance>15</criticalChance>
+				<ignoreShieldDefence>true</ignoreShieldDefence>
+				<pDefMod>0.75</pDefMod>
+				<repeatCount>2</repeatCount>
+			</effect>
+		</effects>
+	</skill>
